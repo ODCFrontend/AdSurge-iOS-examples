@@ -7,7 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		A98ED347951B64EE4FC0C281 /* Pods_AdSurgeDemo_Swift.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 72A26BB14A2BFF510FC8D118 /* Pods_AdSurgeDemo_Swift.framework */; };
+		BB22CC330000000000000003 /* AdSurgeSDK in Frameworks */ = {isa = PBXBuildFile; productRef = BB22CC330000000000000002 /* AdSurgeSDK */; };
+		BB22CC330000000000000004 /* AdSurgeSDK in Embed Frameworks */ = {isa = PBXBuildFile; productRef = BB22CC330000000000000002 /* AdSurgeSDK */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -31,9 +32,6 @@
 		4460CE4E2D8964E10070C77B /* AdSurgeDemo-Swift.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "AdSurgeDemo-Swift.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		4460CE642D8964E30070C77B /* AdSurgeDemo-SwiftTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "AdSurgeDemo-SwiftTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		4460CE6E2D8964E30070C77B /* AdSurgeDemo-SwiftUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "AdSurgeDemo-SwiftUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
-		72A26BB14A2BFF510FC8D118 /* Pods_AdSurgeDemo_Swift.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_AdSurgeDemo_Swift.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		810D11AFBE7FE67EF509F2F0 /* Pods-AdSurgeDemo-Swift.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AdSurgeDemo-Swift.release.xcconfig"; path = "Target Support Files/Pods-AdSurgeDemo-Swift/Pods-AdSurgeDemo-Swift.release.xcconfig"; sourceTree = "<group>"; };
-		BB00DC6EC92C3D4CE7AA72C8 /* Pods-AdSurgeDemo-Swift.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AdSurgeDemo-Swift.debug.xcconfig"; path = "Target Support Files/Pods-AdSurgeDemo-Swift/Pods-AdSurgeDemo-Swift.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -71,12 +69,26 @@
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
+/* Begin PBXCopyFilesBuildPhase section */
+		BB22CC330000000000000005 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				BB22CC330000000000000004 /* AdSurgeSDK in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFrameworksBuildPhase section */
 		4460CE4B2D8964E10070C77B /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A98ED347951B64EE4FC0C281 /* Pods_AdSurgeDemo_Swift.framework in Frameworks */,
+				BB22CC330000000000000003 /* AdSurgeSDK in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -104,8 +116,6 @@
 				4460CE672D8964E30070C77B /* AdSurgeDemo-SwiftTests */,
 				4460CE712D8964E30070C77B /* AdSurgeDemo-SwiftUITests */,
 				4460CE4F2D8964E10070C77B /* Products */,
-				5ABDAC6193E5F096A40A372F /* Pods */,
-				8B9AB788923469E3AE3DD6CB /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -119,24 +129,6 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
-		5ABDAC6193E5F096A40A372F /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				BB00DC6EC92C3D4CE7AA72C8 /* Pods-AdSurgeDemo-Swift.debug.xcconfig */,
-				810D11AFBE7FE67EF509F2F0 /* Pods-AdSurgeDemo-Swift.release.xcconfig */,
-			);
-			name = Pods;
-			path = ../Pods;
-			sourceTree = "<group>";
-		};
-		8B9AB788923469E3AE3DD6CB /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				72A26BB14A2BFF510FC8D118 /* Pods_AdSurgeDemo_Swift.framework */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -144,11 +136,10 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 4460CE772D8964E30070C77B /* Build configuration list for PBXNativeTarget "AdSurgeDemo-Swift" */;
 			buildPhases = (
-				C1BE9E66911D4949C8F93A88 /* [CP] Check Pods Manifest.lock */,
 				4460CE4A2D8964E10070C77B /* Sources */,
 				4460CE4B2D8964E10070C77B /* Frameworks */,
 				4460CE4C2D8964E10070C77B /* Resources */,
-				CC1FE804BAE3BFE17BC3E3AE /* [CP] Copy Pods Resources */,
+				BB22CC330000000000000005 /* Embed Frameworks */,
 			);
 			buildRules = (
 			);
@@ -156,6 +147,9 @@
 			);
 			fileSystemSynchronizedGroups = (
 				4460CE502D8964E10070C77B /* AdSurgeDemo-Swift */,
+			);
+			packageProductDependencies = (
+				BB22CC330000000000000002 /* AdSurgeSDK */,
 			);
 			name = "AdSurgeDemo-Swift";
 			productName = "ODCDemo-Swift";
@@ -238,6 +232,9 @@
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 4460CE4F2D8964E10070C77B /* Products */;
+			packageReferences = (
+				BB22CC330000000000000001 /* XCRemoteSwiftPackageReference "adsurge-adn-ios" */,
+			);
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -272,47 +269,6 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
-/* Begin PBXShellScriptBuildPhase section */
-		C1BE9E66911D4949C8F93A88 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-AdSurgeDemo-Swift-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		CC1FE804BAE3BFE17BC3E3AE /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-AdSurgeDemo-Swift/Pods-AdSurgeDemo-Swift-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-AdSurgeDemo-Swift/Pods-AdSurgeDemo-Swift-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-AdSurgeDemo-Swift/Pods-AdSurgeDemo-Swift-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		4460CE4A2D8964E10070C77B /* Sources */ = {
@@ -351,10 +307,28 @@
 		};
 /* End PBXTargetDependency section */
 
+/* Begin XCRemoteSwiftPackageReference section */
+		BB22CC330000000000000001 /* XCRemoteSwiftPackageReference "adsurge-adn-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ODCFrontend/adsurge-adn-ios.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		BB22CC330000000000000002 /* AdSurgeSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB22CC330000000000000001 /* XCRemoteSwiftPackageReference "adsurge-adn-ios" */;
+			productName = AdSurgeSDK;
+		};
+/* End XCSwiftPackageProductDependency section */
+
 /* Begin XCBuildConfiguration section */
 		4460CE782D8964E30070C77B /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = BB00DC6EC92C3D4CE7AA72C8 /* Pods-AdSurgeDemo-Swift.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -373,6 +347,10 @@
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				IPHONEOS_DEPLOYMENT_TARGET = 13;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -390,7 +368,6 @@
 		};
 		4460CE792D8964E30070C77B /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 810D11AFBE7FE67EF509F2F0 /* Pods-AdSurgeDemo-Swift.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -409,6 +386,10 @@
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				IPHONEOS_DEPLOYMENT_TARGET = 13;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
